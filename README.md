@@ -15,6 +15,7 @@ An AI-powered data analysis agent with a beautiful, modern UI. Upload your data,
 ### Video Demo
 
 [![Watch Demo](assets/video_thumbnail.png)](https://youtu.be/oMZRmC5xFL0)
+[Watch Full Demo on YouTube](https://youtu.be/oMZRmC5xFL0)
 
 > Click image above to watch the demo video
 
