@@ -1,0 +1,21 @@
+# Data files
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.conda/
+venv/
+.env
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+uploads/*.csv
+*.csv

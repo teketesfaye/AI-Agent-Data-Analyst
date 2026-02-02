@@ -1,0 +1,8 @@
+pandas
+streamlit
+google-generativeai
+scikit-learn
+plotly
+requests
+openpyxl
+pyarrow

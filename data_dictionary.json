@@ -1,0 +1,56 @@
+{
+    "supermarket_sales.csv": {
+        "description": "Supermarket sales transaction data containing 100 transactions from January 2024. Key columns: transaction_id, date, store_id (Store_001/002/003), product_id, product_name, category (Dairy/Produce/Meat/Seafood/Bakery/Beverages/Pantry/Deli/Spices), subcategory, brand, unit_price, quantity_sold, total_revenue, cost_price, profit, stock_level, reorder_point, units_per_week (weekly velocity), velocity_status (Fast/Medium/Slow), customer_id, payment_method, region (North/South/East). Use for sales analysis, product performance, revenue trends, and inventory velocity analysis."
+    },
+    "inventory_status.csv": {
+        "description": "Current inventory status for 50 products. Key columns: product_id, product_name, category, current_stock, reorder_point, max_stock, stock_status (OK/Critical), last_restock_date, supplier, lead_time_days, unit_cost, storage_location, expiry_date, days_until_expiry. Use for stock level analysis, reorder alerts, expiry tracking, and supplier management."
+    },
+    "transactions_data.csv": {
+        "description": "Detailed transaction records including amounts, timestamps, and merchant details",
+        "coverage": "Covers transactions throughout the 2010s",
+        "features": [
+            "transaction types",
+            "amounts",
+            "merchant information"
+        ],
+        "usage": "Perfect for analyzing spending patterns and building fraud detection models"
+    },
+    "cards_data.csv": {
+        "description": "Credit and debit card details",
+        "features": [
+            "card limits",
+            "types",
+            "activation dates"
+        ],
+        "linkage": "Links to customer accounts via card_id",
+        "usage": "Essential for understanding customer financial profiles"
+    },
+    "mcc_codes.csv": {
+        "description": "Standard classification codes for business types",
+        "features": [
+            "mcc codes",
+            "descriptions"
+        ],
+        "usage": [
+            "Enables transaction categorization and spending analysis",
+            "Industry-standard MCC codes with descriptions"
+        ]
+    },
+    "train_fraud_labels.json": {
+        "description": "Binary classification labels for transactions",
+        "details": [
+            "Indicates fraudulent vs. legitimate transactions"
+        ],
+        "usage": "Ideal for training supervised fraud detection models"
+    },
+    "users_data.csv": {
+        "description": "Customer demographic and account information",
+        "details": [
+            "Account-related details"
+        ],
+        "usage": "Enables customer segmentation and personalized analysis"
+    },
+    "Segment_Data.csv": {
+        "description": "Customer segmentation data"
+    }
+}
