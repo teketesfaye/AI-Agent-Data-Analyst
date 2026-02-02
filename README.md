@@ -1,6 +1,6 @@
 # Agentic Data Analysis
 
-An AI-powered data analysis agent with a beautiful modern UI. Upload your data, ask questions in natural language, and get intelligent insights with visualizations.
+An AI-powered data analysis agent with a beautiful, modern UI. Upload your data, ask questions in natural language, and get intelligent insights with visualizations.
 
 ## Demo
 
@@ -30,15 +30,6 @@ An AI-powered data analysis agent with a beautiful modern UI. Upload your data, 
 ### AI Models
 - **Google Gemini**: Cloud-based AI (Gemini 2.0 Flash, 1.5 Pro, 1.5 Flash)
 - **Ollama (Local)**: Run models locally for privacy
-
-### UI Features
-- **Bootstrap Color Theme**: Professional color palette
-- **5-Tab Interface**:
-  1. **Data Management**: Upload files, SQL Server connection (demo)
-  2. **AI Chat**: Natural language queries with Quick Prompts
-  3. **Weekly KPI Dashboard**: Revenue, profit, transactions charts
-  4. **Product Velocity Monitor**: Fast/Medium/Slow product tracking
-  5. **Debug Console**: Session state inspection
 
 ### Quick Prompts
 Pre-configured analysis buttons:
@@ -157,14 +148,14 @@ User Query → Model → Tool Call → Execute Python → Model → Response
 # Dockerfile
 FROM python:3.10-slim
 WORKDIR /app
-COPY requirements.txt .
+COPY requirements.txt.
 RUN pip install -r requirements.txt
 COPY . .
 EXPOSE 8501
 CMD ["streamlit", "run", "data_analysis_streamlit_app.py", "--server.port=8501"]
 
 # Build and push
-docker build -t gcr.io/PROJECT_ID/data-analysis-agent .
+docker build -t gcr.io/PROJECT_ID/data-analysis-agent.
 docker push gcr.io/PROJECT_ID/data-analysis-agent
 ```
 
